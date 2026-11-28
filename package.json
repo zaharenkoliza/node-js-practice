@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch --env-file=.env server.js",
-    "db:check": "node --watch --env-file=.env check-db.js"
+    "db:check": "node --watch --env-file=.env check-db.js",
+    "dev:lesson": "node --watch server.lesson.js"
   },
   "keywords": [],
   "author": "",
